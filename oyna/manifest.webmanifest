@@ -1,0 +1,16 @@
+{
+  "name": "Kalkan: Barışın Nöbeti",
+  "short_name": "Kalkan",
+  "description": "Savunma odaklı pixel strateji oyunu.",
+  "lang": "tr",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#121c21",
+  "theme_color": "#121c21",
+  "icons": [
+    { "src": "simge_192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "simge_512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

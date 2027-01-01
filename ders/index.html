@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Ders planları, Kalkan</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kalkan oyunuyla kırk dakikalık beş ders planı: öğretmen sayfası, öğrenci sayfası ve ders kodu. Yazdırılabilir.">
+<meta name="theme-color" content="#2c3142">
+<link rel="icon" href="../g/simge.png">
+<style>
+@font-face{font-family:Barlow;font-weight:500;src:url(../g/Barlow-Medium.woff2);font-display:swap}
+@font-face{font-family:Barlow;font-weight:700;src:url(../g/Barlow-Bold.woff2);font-display:swap}
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(../g/BarlowCondensed-Bold.woff2);font-display:swap}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#2c3142;color:#f4efe1;font:500 17px/1.5 Barlow,"Segoe UI",system-ui,sans-serif}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0}
+p,ol,ul{margin:0}ol,ul{padding-left:1.3em}a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid #ffe2a4;outline-offset:3px}
+header{max-width:210mm;margin:auto;padding:36px 20px 28px}
+h1{font-size:clamp(44px,8vw,72px);margin:18px 0 10px}
+header p{max-width:62ch}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+nav a,nav button{display:inline-flex;align-items:center;min-height:48px;padding:8px 18px;border:2px solid #5d7480;border-radius:8px;background:none;color:inherit;font:700 17px Barlow,sans-serif;text-decoration:none;cursor:pointer}
+nav a:hover{border-color:#2cb8b0}nav button{background:#2cb8b0;border-color:#2cb8b0;color:#0c2025}nav button:hover{background:#45cfc6}
+article{max-width:210mm;margin:0 auto 24px;padding:clamp(20px,5vw,15mm);background:#fff;color:#1b2530;font-size:16px;line-height:1.42}
+.ust{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:#55606b;border-bottom:1px solid #c5ccd2;padding-bottom:6px}
+.bas{display:flex;justify-content:space-between;align-items:flex-start;gap:12px 28px;flex-wrap:wrap;margin-top:14px}
+h2{font-size:46px}h3{font-size:22px;margin:18px 0 6px;color:#0f5f5b}
+.bas>div{flex:1 1 280px}
+.kod{font:700 30px/1.1 "Barlow Condensed",sans-serif;border:2px solid #0f5f5b;border-radius:6px;padding:8px 14px;white-space:nowrap}
+.kod small{display:block;font:500 14px/1.4 Barlow,sans-serif;margin-top:3px}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;border-top:1px solid #c5ccd2;padding:6px 10px 6px 0}th{width:62px;white-space:nowrap}
+.alt{margin-top:16px;font-size:14px;color:#55606b}
+u{display:block;height:30px;border-bottom:1px solid #9aa4ad;text-decoration:none}
+article>ol>li+li{margin-top:8px}
+.test ul{list-style:none;padding:0;margin-top:4px}.test ul li{display:flex;gap:8px;align-items:center;margin-top:3px}.test i{flex:none;width:15px;height:15px;border:1.5px solid #1b2530;border-radius:50%}
+@media(max-width:620px){.iki{grid-template-columns:1fr}}
+@page{size:A4;margin:13mm}
+@media print{
+body{background:none;font-size:11pt}header{display:none}
+article{max-width:none;margin:0;padding:0;font-size:11pt;break-after:page;break-inside:avoid}
+section:last-of-type article:last-child{break-after:auto}
+section.gizli{display:none}
+.iki{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header>
+<a href="../">Kalkan: Barışın Nöbeti</a> · <a href="../en/ders/" lang="en" hreflang="en">English</a>
+<h1>Ders planları</h1>
+<p>Kırk dakikalık beş ders. Her birinde bir öğretmen, bir öğrenci sayfası var. Kendi seçkini kurmak için oyunda Öğren, Ders, Ders hazırla yolunu izle.</p>
+<nav aria-label="Dersler"><a href="#gormek">Görmek</a><a href="#su_ve_ses">Su ve ses</a><a href="#ucus">Uçuş</a><a href="#yorunge">Yörünge</a><a href="#insan_ve_makine">İnsan ve makine</a><button type="button" id="yazdir">Hepsini yazdır</button></nav>
+</header>
+<main><section id="gormek">
+<article><p class="ust"><span>Kalkan: Barışın Nöbeti</span><span>Fizik: ışık ve dalgalar</span></p><div class="bas"><div><h2>Görmek</h2><p>Kamera, termal kamera ve radar aynı yere bakar, başka şey görür.</p></div><p class="kod">KD-0HJG2-6G06P<small>Ders kodu</small></p></div>
+<div class="iki"><div><h3>Dersin sonunda öğrenci</h3><ol class=""><li>Işığın, kızılötesinin ve radyo dalgasının farkını bir örnekle anlatır.</li><li>Bir algılayıcının hangi koşulda işe yaramadığını söyler.</li><li>Görmek ile tanımak arasındaki farkı açıklar.</li></ol></div>
+<div><h3>Hazırlık</h3><ul class="nokta"><li>İki öğrenciye bir telefon ya da bilgisayar yeter.</li><li>Kodu tahtaya yaz ya da <a href="https://ozelmel.github.io/kalkan/oyna/?ders=KD-0HJG2-6G06P">ders bağlantısını</a> gönder.</li><li>Her öğrenciye 1 ile 60 arasında bir numara ver. Oyun ad sormaz.</li></ul></div></div>
+<h3>40 dakikanın akışı</h3>
+<table><tr><th>5 dk</th><td><b>Tahmin.</b> Zifirî karanlıkta bir insanı bulmak için hangi aracı kullanırdın? Neden? Cevapları tahtaya yaz, doğrusunu söyleme.</td></tr>
+<tr><th>25 dk</th><td><b>Oyun.</b> 1.2 Gözcü, 1.7 Sis, 3.1 İrtifa; ardından Tanıma Alanı ve iki soru. Oyun sırayı kendi yürütür.</td></tr>
+<tr><th>10 dk</th><td><b>Konuşma.</b> Tahminlere dön, aşağıdaki sorulardan birini seç.</td></tr></table>
+<div class="iki"><div><h3>Konuşma soruları</h3><ol class=""><li>Kamera, termal kamera ve radar arasından yalnızca ikisini alabilseydin hangilerini seçerdin?</li><li>Bu üç algılayıcı sivil hayatta nerede kullanılır?</li><li>Yanlış tanınan bir iz neye yol açabilir?</li></ol></div>
+<div><h3>Sonuçlar</h3><p>Öğrencinin ekranında KS ile başlayan bir kod çıkar. Oyunda Öğren, Ders, Sonuç tablosu yolunu izle, kodları yapıştır. Tabloyu hesap tablosuna kopyalayabilirsin.</p></div></div>
+<h3>Cevap anahtarı</h3><ol><li><b>Termal kamera zifirî karanlıkta nasıl görür?</b> A. Her cismin yaydığı kızılötesi ışınımı algılar. Mutlak sıfırdan sıcak her cisim kızılötesi ışınım yayar; ısındıkça daha çok yayar. Kamera bu farkı resme çevirir. <a href="https://en.wikipedia.org/wiki/Thermography">Kaynak</a></li><li><b>Kamera siste göremezken radar neden görebilir?</b> C. Radyo dalgaları sisten geçer. Sis, bulut ve yağmur görünür ışığı keser ama çoğu radyo dalgasına saydamdır. Radar bu yüzden kötü havada da çalışır. <a href="https://en.wikipedia.org/wiki/Radar">Kaynak</a></li></ol>
+<p class="alt">Oyunda insanlar savaşmaz; amaç ateşkestir. Oyundaki değerler gerçek performansı göstermez.</p></article>
+<article><p class="ust"><span>Kalkan: Barışın Nöbeti</span><span>Fizik: ışık ve dalgalar</span></p><div class="bas"><div><h2>Görmek</h2><p>Öğrenci sayfası</p></div><p class="kod">KD-0HJG2-6G06P<small>Numaran: ............</small></p></div>
+<h3>Oynamadan önce</h3><p>Zifirî karanlıkta bir insanı bulmak için hangi aracı kullanırdın? Neden?</p><u></u><u></u><u></u>
+<h3>Oynarken</h3><ol><li><b>1.2 Gözcü</b> Neyi, hangi araçla ilk kez gördün?<u></u><u></u></li><li><b>1.7 Sis</b> Sis hangi aracı zorladı? Yerine ne kullandın?<u></u><u></u></li><li><b>3.1 İrtifa</b> Yüksekten geleni bulmak neden ayrı bir radar istedi?<u></u><u></u></li></ol>
+<h3>İki soru</h3><ol class="test"><li><b>Termal kamera zifirî karanlıkta nasıl görür?</b><ul><li><i></i>A. Her cismin yaydığı kızılötesi ışınımı algılar</li><li><i></i>B. Yıldızlardan gelen zayıf ışığı toplayıp yüz kat büyütür</li><li><i></i>C. Görünmez bir far yakar</li></ul></li><li><b>Kamera siste göremezken radar neden görebilir?</b><ul><li><i></i>A. Yaydığı sıcak hava sisi ısıtıp dağıtır</li><li><i></i>B. Sisin üstünden bakar</li><li><i></i>C. Radyo dalgaları sisten geçer</li></ul></li></ol>
+<h3>Son söz</h3><p>İlk tahminini şimdi nasıl değiştirirdin?</p><u></u><u></u></article></section><section id="su_ve_ses">
+<article><p class="ust"><span>Kalkan: Barışın Nöbeti</span><span>Fizik: kaldırma kuvveti ve ses</span></p><div class="bas"><div><h2>Su ve ses</h2><p>Çelik gemi neden yüzer, suyun altı neden dinlenir?</p></div><p class="kod">KD-531MM-CG0KC<small>Ders kodu</small></p></div>
+<div class="iki"><div><h3>Dersin sonunda öğrenci</h3><ol class=""><li>Kaldırma kuvvetini, yerinden itilen suyla açıklar.</li><li>Sesin suda ve havada nasıl yayıldığını karşılaştırır.</li><li>Yankıdan uzaklık bulma fikrini anlatır.</li></ol></div>
+<div><h3>Hazırlık</h3><ul class="nokta"><li>İki öğrenciye bir telefon ya da bilgisayar yeter.</li><li>Kodu tahtaya yaz ya da <a href="https://ozelmel.github.io/kalkan/oyna/?ders=KD-531MM-CG0KC">ders bağlantısını</a> gönder.</li><li>Her öğrenciye 1 ile 60 arasında bir numara ver. Oyun ad sormaz.</li></ul></div></div>
+<h3>40 dakikanın akışı</h3>
+<table><tr><th>5 dk</th><td><b>Tahmin.</b> Demir bir çivi batar, demir bir gemi yüzer. Neden? Cevapları tahtaya yaz, doğrusunu söyleme.</td></tr>
+<tr><th>24 dk</th><td><b>Oyun.</b> 2.1 Açık Deniz, 2.3 Derinlik, 2.4 Sessiz Av; ardından Tanıma Alanı ve iki soru. Oyun sırayı kendi yürütür.</td></tr>
+<tr><th>11 dk</th><td><b>Konuşma.</b> Tahminlere dön, aşağıdaki sorulardan birini seç.</td></tr></table>
+<div class="iki"><div><h3>Konuşma soruları</h3><ol class=""><li>Sesin sudaki hızı saniyede yaklaşık 1500 metredir. Yankı 4 saniyede dönerse cisim ne kadar uzaktadır?</li><li>Sonar balıkçılıkta ve deniz araştırmalarında ne işe yarar?</li><li>Gemi gürültüsü deniz canlılarını nasıl etkiler?</li></ol></div>
+<div><h3>Sonuçlar</h3><p>Öğrencinin ekranında KS ile başlayan bir kod çıkar. Oyunda Öğren, Ders, Sonuç tablosu yolunu izle, kodları yapıştır. Tabloyu hesap tablosuna kopyalayabilirsin.</p></div></div>
+<h3>Cevap anahtarı</h3><ol><li><b>Binlerce tonluk çelik bir gemi neden batmaz?</b> C. Yana ittiği suyun ağırlığı kadar kaldırıldığı için. Arşimet ilkesi: suya giren cisim, yerini aldığı suyun ağırlığı kadar bir kuvvetle yukarı itilir. Geniş gövde çok su iter. <a href="https://en.wikipedia.org/wiki/Buoyancy">Kaynak</a></li><li><b>Denizaltını ararken neden ses kullanılır?</b> A. Ses suda havadakinden daha uzağa ve hızlı gider. Ses su altında havadakinden hem daha hızlı hem daha uzağa yol alır. Sonar bir ses yollar, yankısından uzaklığı bulur. <a href="https://en.wikipedia.org/wiki/Sonar">Kaynak</a></li></ol>
+<p class="alt">Oyunda insanlar savaşmaz; amaç ateşkestir. Oyundaki değerler gerçek performansı göstermez.</p></article>
+<article><p class="ust"><span>Kalkan: Barışın Nöbeti</span><span>Fizik: kaldırma kuvveti ve ses</span></p><div class="bas"><div><h2>Su ve ses</h2><p>Öğrenci sayfası</p></div><p class="kod">KD-531MM-CG0KC<small>Numaran: ............</small></p></div>
+<h3>Oynamadan önce</h3><p>Demir bir çivi batar, demir bir gemi yüzer. Neden?</p><u></u><u></u><u></u>
+<h3>Oynarken</h3><ol><li><b>2.1 Açık Deniz</b> Gemiler karadaki araçlardan farklı olarak nasıl hareket etti?<u></u><u></u></li><li><b>2.3 Derinlik</b> Su altındakini hangi araç buldu, hangisi hiç göremedi?<u></u><u></u></li><li><b>2.4 Sessiz Av</b> Duyduğun izi tanımadan önce ne yaptın?<u></u><u></u></li></ol>
+<h3>İki soru</h3><ol class="test"><li><b>Binlerce tonluk çelik bir gemi neden batmaz?</b><ul><li><i></i>A. Çelik sudan hafif olduğu için</li><li><i></i>B. Pervanesi onu yukarı ittiği için</li><li><i></i>C. Yana ittiği suyun ağırlığı kadar kaldırıldığı için</li></ul></li><li><b>Denizaltını ararken neden ses kullanılır?</b><ul><li><i></i>A. Ses suda havadakinden daha uzağa ve hızlı gider</li><li><i></i>B. Denizin içindeki sesi balık sürüleri uzağa taşır</li><li><i></i>C. Ses daha ucuzdur</li></ul></li></ol>
+<h3>Son söz</h3><p>İlk tahminini şimdi nasıl değiştirirdin?</p><u></u><u></u></article></section><section id="ucus">
+<article><p class="ust"><span>Kalkan: Barışın Nöbeti</span><span>Fizik: kaldırma ve denge</span></p><div class="bas"><div><h2>Uçuş</h2><p>Uzun kanat, ince hava ve uçağı dengede tutan bilgisayar.</p></div><p class="kod">KD-APBDJ-V01DZ<small>Ders kodu</small></p></div>
+<div class="iki"><div><h3>Dersin sonunda öğrenci</h3><ol class=""><li>Kanat biçiminin havada kalma süresine etkisini açıklar.</li><li>Uçuş bilgisayarının dengeyi nasıl koruduğunu anlatır.</li><li>Bir tasarımda kazanılan özelliğin bedelini söyler.</li></ol></div>
+<div><h3>Hazırlık</h3><ul class="nokta"><li>İki öğrenciye bir telefon ya da bilgisayar yeter.</li><li>Kodu tahtaya yaz ya da <a href="https://ozelmel.github.io/kalkan/oyna/?ders=KD-APBDJ-V01DZ">ders bağlantısını</a> gönder.</li><li>Her öğrenciye 1 ile 60 arasında bir numara ver. Oyun ad sormaz.</li></ul></div></div>
+<h3>40 dakikanın akışı</h3>
+<table><tr><th>5 dk</th><td><b>Tahmin.</b> Saatlerce havada kalması istenen bir uçağın kanadı nasıl olmalı? Çiz. Cevapları tahtaya yaz, doğrusunu söyleme.</td></tr>
+<tr><th>24 dk</th><td><b>Oyun.</b> 3.2 Sürü, 3.6 Uzun Nöbet, 3.8 Önleme; ardından Anti Kartları ve iki soru. Oyun sırayı kendi yürütür.</td></tr>
+<tr><th>11 dk</th><td><b>Konuşma.</b> Tahminlere dön, aşağıdaki sorulardan birini seç.</td></tr></table>
+<div class="iki"><div><h3>Konuşma soruları</h3><ol class=""><li>Planörün kanadı neden uzun, savaş uçağınınki neden kısadır?</li><li>Yangın gözlemek için bir uçak tasarlasan nelerden vazgeçerdin?</li><li>Pilotla kanat arasına bilgisayar koymanın yararı ve riski nedir?</li></ol></div>
+<div><h3>Sonuçlar</h3><p>Öğrencinin ekranında KS ile başlayan bir kod çıkar. Oyunda Öğren, Ders, Sonuç tablosu yolunu izle, kodları yapıştır. Tabloyu hesap tablosuna kopyalayabilirsin.</p></div></div>
+<h3>Cevap anahtarı</h3><ol><li><b>Uzun süre uçan İHA’ların kanatları neden uzun ve dardır?</b> C. Aynı kaldırmada hava direnci azalsın diye. Kanat uzayıp daraldıkça kaldırmanın sürüklemeye oranı artar. Aynı yakıtla daha uzun uçulur; planörler de bu yüzden böyledir. <a href="https://en.wikipedia.org/wiki/Aspect_ratio_(aeronautics)">Kaynak</a></li><li><b>Yeni jetlerde pilotun kumandası ile kanat arasında ne vardır?</b> C. Uçağı dengede tutan bilgisayarlar. Pilotun hareketi elektrik sinyaline dönüşür. Bilgisayar kanatçıkları ayarlar, uçağı güvenli sınırların içinde tutar. <a href="https://en.wikipedia.org/wiki/Fly-by-wire">Kaynak</a></li></ol>
+<p class="alt">Oyunda insanlar savaşmaz; amaç ateşkestir. Oyundaki değerler gerçek performansı göstermez.</p></article>
+<article><p class="ust"><span>Kalkan: Barışın Nöbeti</span><span>Fizik: kaldırma ve denge</span></p><div class="bas"><div><h2>Uçuş</h2><p>Öğrenci sayfası</p></div><p class="kod">KD-APBDJ-V01DZ<small>Numaran: ............</small></p></div>
+<h3>Oynamadan önce</h3><p>Saatlerce havada kalması istenen bir uçağın kanadı nasıl olmalı? Çiz.</p><u></u><u></u><u></u>
+<h3>Oynarken</h3><ol><li><b>3.2 Sürü</b> Kalabalık gelen küçük araçları tek tek mi, birlikte mi durdurdun?<u></u><u></u></li><li><b>3.6 Uzun Nöbet</b> Uzun süre havada kalan araç sana ne kazandırdı?<u></u><u></u></li><li><b>3.8 Önleme</b> Uçağın piste bağlı olması nöbetini nasıl değiştirdi?<u></u><u></u></li></ol>
+<h3>İki soru</h3><ol class="test"><li><b>Uzun süre uçan İHA’ların kanatları neden uzun ve dardır?</b><ul><li><i></i>A. Kuşlar korksun diye</li><li><i></i>B. İnince dar hangarlara daha kolay sığabilsin diye</li><li><i></i>C. Aynı kaldırmada hava direnci azalsın diye</li></ul></li><li><b>Yeni jetlerde pilotun kumandası ile kanat arasında ne vardır?</b><ul><li><i></i>A. Uzun bir halat</li><li><i></i>B. Yalnızca ayakla basılan hidrolik bir pedal</li><li><i></i>C. Uçağı dengede tutan bilgisayarlar</li></ul></li></ol>
+<h3>Son söz</h3><p>İlk tahminini şimdi nasıl değiştirirdin?</p><u></u><u></u></article></section><section id="yorunge">
+<article><p class="ust"><span>Kalkan: Barışın Nöbeti</span><span>Fizik ve coğrafya: Dünya&#x27;nın dönüşü</span></p><div class="bas"><div><h2>Yörünge</h2><p>Uydu neden hep başka yeri görür, konum nasıl bulunur?</p></div><p class="kod">KD-SX6Q7-N012N<small>Ders kodu</small></p></div>
+<div class="iki"><div><h3>Dersin sonunda öğrenci</h3><ol class=""><li>Uydunun izinin her turda neden kaydığını açıklar.</li><li>Konum bulmak için neden dört uydu gerektiğini anlatır.</li><li>Alçak ve yüksek yörüngenin farkını söyler.</li></ol></div>
+<div><h3>Hazırlık</h3><ul class="nokta"><li>İki öğrenciye bir telefon ya da bilgisayar yeter.</li><li>Kodu tahtaya yaz ya da <a href="https://ozelmel.github.io/kalkan/oyna/?ders=KD-SX6Q7-N012N">ders bağlantısını</a> gönder.</li><li>Her öğrenciye 1 ile 60 arasında bir numara ver. Oyun ad sormaz.</li></ul></div></div>
+<h3>40 dakikanın akışı</h3>
+<table><tr><th>5 dk</th><td><b>Tahmin.</b> Bir uydu hep aynı yolda döndüğü hâlde neden her turda başka bir yeri görür? Cevapları tahtaya yaz, doğrusunu söyleme.</td></tr>
+<tr><th>26 dk</th><td><b>Oyun.</b> 6.2 Geçiş Penceresi, 6.3 Bağlantı, 6.4 Konum; ardından Anti Kartları ve iki soru. Oyun sırayı kendi yürütür.</td></tr>
+<tr><th>9 dk</th><td><b>Konuşma.</b> Tahminlere dön, aşağıdaki sorulardan birini seç.</td></tr></table>
+<div class="iki"><div><h3>Konuşma soruları</h3><ol class=""><li>Uydu Dünya’yı 90 dakikada dolanıyor. Bir günde kaç tur atar?</li><li>Telefonun konumu bulamazsa günlük hayatta neler aksar?</li><li>Uzayın silahsız kalması neden herkesin yararına?</li></ol></div>
+<div><h3>Sonuçlar</h3><p>Öğrencinin ekranında KS ile başlayan bir kod çıkar. Oyunda Öğren, Ders, Sonuç tablosu yolunu izle, kodları yapıştır. Tabloyu hesap tablosuna kopyalayabilirsin.</p></div></div>
+<h3>Cevap anahtarı</h3><ol><li><b>Bir gözlem uydusu neden her turda başka bir yeri görür?</b> A. O dönerken altındaki Dünya da döndüğü için. Uydu Dünya’yı yaklaşık bir buçuk saatte dolanır. Bu sürede yer doğuya döner ve uydu bir önceki izinin batısından geçer. <a href="https://en.wikipedia.org/wiki/Ground_track">Kaynak</a></li><li><b>Telefonun konumunu bulmak için neden en az dört uydu gerekir?</b> A. Üçü yeri, dördüncüsü saat hatasını bulduğu için. Uzaklık, sinyalin yolda geçirdiği süreden bulunur. Telefonun saati uydununki kadar doğru değildir; dördüncü ölçüm bu hatayı da çözer. <a href="https://en.wikipedia.org/wiki/Global_Positioning_System">Kaynak</a></li></ol>
+<p class="alt">Oyunda insanlar savaşmaz; amaç ateşkestir. Oyundaki değerler gerçek performansı göstermez.</p></article>
+<article><p class="ust"><span>Kalkan: Barışın Nöbeti</span><span>Fizik ve coğrafya: Dünya&#x27;nın dönüşü</span></p><div class="bas"><div><h2>Yörünge</h2><p>Öğrenci sayfası</p></div><p class="kod">KD-SX6Q7-N012N<small>Numaran: ............</small></p></div>
+<h3>Oynamadan önce</h3><p>Bir uydu hep aynı yolda döndüğü hâlde neden her turda başka bir yeri görür?</p><u></u><u></u><u></u>
+<h3>Oynarken</h3><ol><li><b>6.2 Geçiş Penceresi</b> Uydunun geçişini beklemek planını nasıl değiştirdi?<u></u><u></u></li><li><b>6.3 Bağlantı</b> Yüksek ve alçak uydunun farkını nerede hissettin?<u></u><u></u></li><li><b>6.4 Konum</b> Konum bozulunca ne yaptın?<u></u><u></u></li></ol>
+<h3>İki soru</h3><ol class="test"><li><b>Bir gözlem uydusu neden her turda başka bir yeri görür?</b><ul><li><i></i>A. O dönerken altındaki Dünya da döndüğü için</li><li><i></i>B. Kamerasını her turda biraz yana çevirdiği için</li><li><i></i>C. Her turda biraz daha yükseldiği için</li></ul></li><li><b>Telefonun konumunu bulmak için neden en az dört uydu gerekir?</b><ul><li><i></i>A. Üçü yeri, dördüncüsü saat hatasını bulduğu için</li><li><i></i>B. Dört ana yönün her birine bir uydu düşmesi gerektiği için</li><li><i></i>C. Üç uydunun sinyali çok zayıf kaldığı için</li></ul></li></ol>
+<h3>Son söz</h3><p>İlk tahminini şimdi nasıl değiştirirdin?</p><u></u><u></u></article></section><section id="insan_ve_makine">
+<article><p class="ust"><span>Kalkan: Barışın Nöbeti</span><span>Bilişim: yapay zekâ ve sorumluluk</span></p><div class="bas"><div><h2>İnsan ve makine</h2><p>Makine önerir, kararı kim verir? Tartışma dersi.</p></div><p class="kod">KD-1RFDV-V00CF<small>Ders kodu</small></p></div>
+<div class="iki"><div><h3>Dersin sonunda öğrenci</h3><ol class=""><li>“İnsan döngüde” sözünü kendi cümlesiyle açıklar.</li><li>Otomasyon yanlılığına günlük hayattan örnek verir.</li><li>Bir kararın sorumluluğunun kimde olduğunu tartışır.</li></ol></div>
+<div><h3>Hazırlık</h3><ul class="nokta"><li>İki öğrenciye bir telefon ya da bilgisayar yeter.</li><li>Kodu tahtaya yaz ya da <a href="https://ozelmel.github.io/kalkan/oyna/?ders=KD-1RFDV-V00CF">ders bağlantısını</a> gönder.</li><li>Her öğrenciye 1 ile 60 arasında bir numara ver. Oyun ad sormaz.</li></ul></div></div>
+<h3>40 dakikanın akışı</h3>
+<table><tr><th>5 dk</th><td><b>Tahmin.</b> Bir makinenin kararına ne zaman güvenirsin, ne zaman güvenmezsin? Cevapları tahtaya yaz, doğrusunu söyleme.</td></tr>
+<tr><th>26 dk</th><td><b>Oyun.</b> 1.4 Doğru Karşılık, 4.4 Uzaktan Nöbet, 6.10 Ateşkes; ardından Anti Kartları ve iki soru. Oyun sırayı kendi yürütür.</td></tr>
+<tr><th>9 dk</th><td><b>Konuşma.</b> Tahminlere dön, aşağıdaki sorulardan birini seç.</td></tr></table>
+<div class="iki"><div><h3>Konuşma soruları</h3><ol class=""><li>Navigasyon yanlış yol gösterse fark eder misin? Nasıl?</li><li>Makinenin önerisi yanlış çıkarsa sorumlu kimdir?</li><li>Hangi kararlar hiçbir zaman makineye bırakılmamalı?</li></ol></div>
+<div><h3>Sonuçlar</h3><p>Öğrencinin ekranında KS ile başlayan bir kod çıkar. Oyunda Öğren, Ders, Sonuç tablosu yolunu izle, kodları yapıştır. Tabloyu hesap tablosuna kopyalayabilirsin.</p></div></div>
+<h3>Cevap anahtarı</h3><ol><li><b>İnsan, bilgisayarın önerisini neden yine de denetlemelidir?</b> B. Öneriye sorgusuz güvenmek hatayı gizlediği için. İnsan otomatik önerilere fazla güvenme eğilimindedir; buna otomasyon yanlılığı denir. Doğru olan karşı bilgiyi bile gözden kaçırabilir. <a href="https://en.wikipedia.org/wiki/Automation_bias">Kaynak</a></li><li><b>Bir yapay zekâ sisteminde “insan döngüde” ne demektir?</b> B. Son kararı bir insanın vermesi. Yazılım bakar, hesaplar ve önerir; kararı insan verir ve hesabını da o verir. Pusula’nın bu oyunda hiç ateş emri vermemesinin nedeni budur. <a href="https://en.wikipedia.org/wiki/Human-in-the-loop">Kaynak</a></li></ol>
+<p class="alt">Oyunda insanlar savaşmaz; amaç ateşkestir. Oyundaki değerler gerçek performansı göstermez.</p></article>
+<article><p class="ust"><span>Kalkan: Barışın Nöbeti</span><span>Bilişim: yapay zekâ ve sorumluluk</span></p><div class="bas"><div><h2>İnsan ve makine</h2><p>Öğrenci sayfası</p></div><p class="kod">KD-1RFDV-V00CF<small>Numaran: ............</small></p></div>
+<h3>Oynamadan önce</h3><p>Bir makinenin kararına ne zaman güvenirsin, ne zaman güvenmezsin?</p><u></u><u></u><u></u>
+<h3>Oynarken</h3><ol><li><b>1.4 Doğru Karşılık</b> Karşılığın gelen araca göre çok büyük olsaydı ne olurdu?<u></u><u></u></li><li><b>4.4 Uzaktan Nöbet</b> Riskli yere insan yerine makine göndermek neyi değiştirdi?<u></u><u></u></li><li><b>6.10 Ateşkes</b> Ateş etmeden önce tanımak sana ne kazandırdı?<u></u><u></u></li></ol>
+<h3>İki soru</h3><ol class="test"><li><b>İnsan, bilgisayarın önerisini neden yine de denetlemelidir?</b><ul><li><i></i>A. Bilgisayar uzun nöbetlerde yorulup yavaşladığı için</li><li><i></i>B. Öneriye sorgusuz güvenmek hatayı gizlediği için</li><li><i></i>C. Kural öyle olduğu için</li></ul></li><li><b>Bir yapay zekâ sisteminde “insan döngüde” ne demektir?</b><ul><li><i></i>A. Yazılımın insan sesiyle konuşması</li><li><i></i>B. Son kararı bir insanın vermesi</li><li><i></i>C. Makinenin içinde hep bir insanın oturması</li></ul></li></ol>
+<h3>Son söz</h3><p>İlk tahminini şimdi nasıl değiştirirdin?</p><u></u><u></u></article></section></main>
+<script>
+{
+const bolum = [...document.querySelectorAll('section')], d = document.getElementById('yazdir');
+// Bir ders seçiliyse yalnızca o yazdırılır.
+const sec = () => {
+	const s = document.getElementById(location.hash.slice(1));
+	bolum.forEach(b => b.classList.toggle('gizli', !!s && b !== s));
+	d.textContent = s ? `${s.querySelector('h2').textContent} dersini yazdır` : 'Hepsini yazdır';
+};
+addEventListener('hashchange', sec);
+sec();
+d.addEventListener('click', () => print());
+}
+</script>
+</body>
+</html>
